@@ -1,6 +1,6 @@
 """
 4PAM2024 Data Science Lab 1 - Assignment 1: Visualisation
-Student: Anto Atyiro
+Student: Anto Styiro
 """
 
 from pathlib import Path
